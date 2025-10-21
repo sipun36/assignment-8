@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Calculator</title>
+  <style>
+    .calculator {
+      max-inline-size: 22rem;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0px 3px 6px 0px rgba(0, 0, 0, 0.15), 0px 2px 4px 0px rgba(0, 0, 0, 0.12);
+      display: grid;
+      justify-content: center;
+      align-items: center;
+      overflow: scroll;
+      height: 200px;
+      padding: 1rem;
+    }
+
+    .calculator__output {
+      font-size: 2rem;
+      text-align: end;
+      background: hsl(202, 11%, 29%);
+      color: hsl(255, 100%, 100%);
+      padding: 0.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .calculator__keys {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.5rem;
+    }
+
+    .calculator__key {
+      padding: 1rem;
+      font-size: 1.5rem;
+      background: #eee;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .calculator__key:hover {
+      background: #ddd;
+    }
+
+    .calculator__key--operator {
+      background-color: #f9a825;
+      color: white;
+    }
+
+    .calculator__key--enter {
+      grid-column: 4 / 5;
+      grid-row: 2 / span 4;
+      background-color: #00c853;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<div class="calculator">
+  <div class="calculator__output" id="output">0</div>
+  <div class="calculator__keys">
+    <button class="calculator__key calculator__key--operator" data-action="add">+</button>
+    <button class="calculator__key calculator__key--operator" data-action="subtract">-</button>
+    <button class="calculator__key calculator__key--operator" data-action="multiply">×</button>
+    <button class="calculator__key calculator__key--operator" data-action="divide">÷</button>
+
+    <button class="calculator__key">1</button>
+    <button class="calculator__key">2</button>
+    <button class="calculator__key">3</button>
+    <button class="calculator__key">4</button>
+    <button class="calculator__key">5</button>
+    <button class="calculator__key">6</button>
+    <button class="calculator__key">7</button>
+    <button class="calculator__key">8</button>
+    <button class="calculator__key">9</button>
+    <button class="calculator__key">0</button>
+    <button class="calculator__key">.</button>
+    <button class="calculator__key" data-action="clear">AC</button>
+    <button class="calculator__key calculator__key--enter" data-action="calculate">=</button>
+  </div>
+</div>
+
+</body>
+</html>
